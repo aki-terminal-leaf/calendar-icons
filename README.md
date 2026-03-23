@@ -12,6 +12,8 @@
 | `pixel` | 8-bit retro pixel art | 🟩⬛ |
 | `autumn` | Warm gradient, earthy tones | 🍂🟫 |
 | `pastel` | Soft colors, different per month | 🩷💜 |
+| `svg` | SVG rounded stroke M/D layout | ✒️🎨 |
+| `svg-padded` | Same with zero-padded month (01~12) | ✒️📐 |
 
 ## Usage
 
@@ -55,7 +57,7 @@ https://raw.githubusercontent.com/aki-terminal-leaf/calendar-icons/main/pixel/01
   12/01.png ~ 12/31.png
 ```
 
-Available styles: `classic`, `dark`, `minimal`, `pixel`, `autumn`, `pastel`
+Available styles: `classic`, `dark`, `minimal`, `pixel`, `autumn`, `pastel`, `svg`, `svg-padded`
 
 February includes 29 (leap day).
 
